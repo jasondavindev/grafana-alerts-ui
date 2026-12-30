@@ -1,7 +1,6 @@
 global:
   image:
-    repository: jasoncarneiro/alerts-panel
-    tag: "v3"
+    repository: jasoncarneiro/grafana-alerts-ui
 web:
   route:
     host: k8s.com
