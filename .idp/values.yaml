@@ -1,0 +1,10 @@
+global:
+  image:
+    repository: jasoncarneiro/alerts-panel
+    tag: "v3"
+web:
+  route:
+    host: k8s.com
+    pathPrefix: /alerts
+  port: 8080
+  pdb: {}
